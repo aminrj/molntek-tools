@@ -1,0 +1,6 @@
+# Nested git repos — managed independently, not tracked by this umbrella
+mcp-canary/
+agentic-mcp-bench/
+agentdojo-live/
+agentic-cloudtrail-injection/
+agent-killchain/
